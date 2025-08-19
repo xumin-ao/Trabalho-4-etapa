@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTIFÓLIO PESSOAL - Junior Rodrigues</title>
+
+<style>
+/*** LIMPANDO FORMATAÇÕES ***/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*** FORMATAÇÕES INICIAIS ***/
+
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: rgb(143, 143, 143);
+    font-size: 25px;
+}
+
+h1{
+    color: rgb(82, 82, 82);
+    font-size: 60px;
+}
+
+h2{
+    color: rgb(82, 82, 82);
+    border-left: 5px solid orangered;
+    padding-left: 10px;
+}
+
+h3{
+    font-size: 16px;
+}
+
+h4{
+    font-size: 12px;
+}
+
+/*** Deixando a fonte um pouco menor em telas pequenas usando media queries ***/
+
+@media (max-width: 768px) {
+    body {
+        font-size: 18px;
+    }
+    h1 {
+        font-size: 36px;
+    }
+}
+
+/*** CABEÇALHO DA PÁGINA ***/
+
+#header{
+    background-color: orangered;
+    padding: 15px;
+    text-align: center;
+}
+
+#titulo, #menu{
+    padding: 10px;
+}
+
+#header a:link, #header a:visited{
+    color: white;
+    padding: 6px 10px;
+    text-decoration: none;
+}
+
+#header a:hover{
+    color: rgb(82, 82, 82);
+    background-color: white;
+    border-radius: 4px;
+}
+
+.cor{
+    color: white;
+}
+
+/*** FORMATAÇÕES DA POSTAGEM INCIAL ***/
+
+    /*** usei max-width: 1200px; + width: 100% para ficar responsivo em telas menores. ***/
+#content{
+    max-width: 1200px;
+    width: 100%;
+    padding: 15px;
+    margin: 0 auto;
+}
+
+.post{
+    padding: 20px;
+    margin-bottom: 20px;
+    background: white;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.img1{
+    width: 940px;
+    padding: 30px;
+}
+
+/*** FORMATAÇÃO DO RODAPÉ ***/
+
+#footer{
+    clear: both;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    background-color: orangered;
+}
+
+</style>
+
+</head>
+<body>
+    
+    <!-- CABEÇALHO DA PÁGINA -->
+    <section id="header">
+        <div id="titulo">
+            <h1>Portifólio <span class="cor"> Pessoal</span></h1>
+        </div>
+       
+        <nav id="menu">
+            <a href="index.html">HOME</a>
+            <a href="sobremim.html">SOBRE MIM</a>
+            <a href="portifolio.html">PORTIFÓLIO</a>
+            <a href="formacao.html">FORMAÇÃO</a>
+            <a href="contato.html">CONTATO</a>
+        </nav>
+    
+    </section>
+    <!-- FIM DO CABEÇALHO -->
+
+    <!-- PÁGINA INICIAL DO PORTIFÓLIO -->
+    <section id="content">
+          
+        <article class="post">
+            <img class="img1" src="IMAGENS/imagem1.png">
+            <h2>Apresentação</h2>
+            <br>
+            <p>
+                Sou Junior Rodrigues, um profissional dedicado e experiente na área de TI, sempre comprometido em entregar soluções eficientes e inovadoras. Tenho facilidade em compreender necessidades e transformá-las em projetos bem estruturados, garantindo qualidade e resultados.
+                
+            </p>
+            <br>
+            <p>                           
+                Minha paixão pela tecnologia nasceu ainda na infância, quando passava horas explorando computadores e jogos, curioso para entender como tudo funcionava. Essa curiosidade se transformou em vocação, e hoje coloco minha energia em desenvolver projetos criativos, funcionais e que realmente fazem a diferença.
+                
+            </p>
+            <br>
+            <p>                
+                Além do trabalho, tenho hobbies que me inspiram e fortalecem minha criatividade. Gosto de jogar videogames, principalmente títulos de aventura e estratégia, pois eles me desafiam a pensar de forma diferente e encontrar soluções inteligentes. Também sou fã de leitura, desde livros técnicos de programação até romances de ficção científica, que estimulam minha imaginação. Nos momentos de lazer, gosto de fotografia e de registrar detalhes do cotidiano que muitas vezes passam despercebidos.
+                
+            </p>
+            <br>
+            <p>
+                Outra paixão é a música: costumo ouvir trilhas sonoras instrumentais enquanto trabalho, pois elas me ajudam a manter o foco e a concentração. Também valorizo momentos ao ar livre, como caminhar, praticar esportes e viajar para conhecer novos lugares — experiências que me ajudam a expandir minha visão de mundo e trazer novas ideias para meus projetos.
+                
+            </p>
+            <br>
+            <p>    
+                Acredito que tecnologia e criatividade caminham juntas, e meu objetivo é continuar evoluindo como profissional, aprendendo sempre e aplicando meu conhecimento para transformar ideias em soluções reais. Estou à disposição para colaborar em projetos que unam inovação, qualidade e impacto positivo.
+            </p>
+            <br>
+        </article>
+    </section>
+    <!-- FIM DA PÁGINA INICIAL -->
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div id="footer">
+        <h3>Todos os direitos reservador - Junior Rodrigues</h3>
+        <h4>"Transformando ideias em soluções criativas, unindo paixão por tecnologia e inovação para construir o futuro, um projeto de cada vez."</h4>
+    </div>
+
+</body>
+</html>
