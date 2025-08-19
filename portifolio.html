@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTIFÓLIO PESSOAL - Junior Rodrigues - PORTIFÓLIO</title>
+<style>
+/*** LIMPANDO FORMATAÇÕES ***/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*** FORMATAÇÕES INICIAIS ***/
+
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: rgb(143, 143, 143);
+    font-size: 25px;
+}
+
+h1{
+    color: rgb(82, 82, 82);
+    font-size: 60px;
+}
+
+h2{
+    color: rgb(82, 82, 82);
+    border-left: 5px solid orangered;
+    padding-left: 10px;
+}
+
+h3{
+    font-size: 16px;
+}
+
+h4{
+    font-size: 12px;
+}
+
+/*** Deixando a fonte um pouco menor em telas pequenas usando media queries ***/
+
+@media (max-width: 768px) {
+    body {
+        font-size: 18px;
+    }
+    h1 {
+        font-size: 36px;
+    }
+}
+
+/*** CABEÇALHO DA PÁGINA ***/
+
+#header{
+    background-color: orangered;
+    padding: 15px;
+    text-align: center;
+}
+
+#titulo, #menu{
+    padding: 10px;
+}
+
+#header a:link, #header a:visited{
+    color: white;
+    padding: 6px 10px;
+    text-decoration: none;
+}
+
+#header a:hover{
+    color: rgb(82, 82, 82);
+    background-color: white;
+    border-radius: 4px;
+}
+
+.cor{
+    color: white;
+}
+
+/*** FORMATAÇÕES DA POSTAGEM INCIAL ***/
+
+    /*** usei max-width: 1200px; + width: 100% para ficar responsivo em telas menores. ***/
+#content{
+    max-width: 1200px;
+    width: 100%;
+    padding: 15px;
+    margin: 0 auto;
+}
+
+.post{
+    padding: 20px;
+    margin-bottom: 20px;
+    background: white;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.lista{
+    list-style: none;
+}
+
+/*** FORMATAÇÃO DO RODAPÉ ***/
+
+#footer{
+    clear: both;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    background-color: orangered;
+}
+
+
+</style>
+
+</head>
+<body>
+    
+    <!-- CABEÇALHO DA PÁGINA -->
+    <section id="header">
+        <div id="titulo">
+            <h1>Portifólio <span class="cor"> Pessoal</span></h1>
+        </div>
+            <nav id="menu">
+                <a href="CV.html" >HOME</a>
+                <a href="sobremim.html">SOBRE MIM</a>
+                <a href="portifolio.html">PORTIFÓLIO</a>
+                <a href="formacao.html" >FORMAÇÃO</a>
+                <a href="contato.html">CONTATO</a>
+            </nav>
+        
+    
+    </section>
+    <!-- FIM DO CABEÇALHO -->
+
+    <!-- PRIMEIRO POST FALANDO SOBRE MIM -->
+    <section id="content">
+         
+        <article class="post">
+            <h2>Apresentação</h2>
+            <br>
+            <p>
+                    Sou Junior Rodrigues, um profissional apaixonado por tecnologia desde a infância, quando os jogos se tornaram minha maior inspiração para seguir carreira na área de TI. Sempre fui movido pela curiosidade em entender como as coisas funcionam e transformar ideias em soluções reais. Hoje, coloco essa paixão em prática no desenvolvimento de projetos criativos e funcionais, unindo inovação, dedicação e visão estratégica.
+            </p>
+            <br>      
+        </article>
+          
+    </section>
+    <!-- FIM DO PRIMEIRO POST -->
+
+    <!-- SEGUNDO POST FALANDO SOBRE PROJETOS E UM POUCO DO MEU TRABALHO -->
+    <section id="content">
+        
+        <article class="post">
+            <h2>Projetos</h2>
+            <ul class="lista">
+                <br>
+                <li>Sistema de Gestão Empresarial: Desenvolvimento de um sistema web para pequenas empresas, com foco no controle de estoque e vendas em tempo real. O projeto inclui relatórios inteligentes, automação de processos e interface amigável.</li>
+                <br>
+                <li>Plataforma de Portfólio: Criação de uma plataforma interativa para profissionais de TI apresentarem suas experiências e projetos de forma moderna e acessível.</li>
+                <br>
+                <li>Aplicação Interativa com Gamificação: Projeto experimental inspirado nos jogos que marcaram minha infância, explorando mecânicas de gamificação para engajar usuários em ambientes digitais.</li>
+                <br>
+            </ul>
+        </article>
+   
+    </section>
+    <!-- FIM DO SEGUNDO POST -->
+
+    <!-- TERCEIRO POST FALANDO MINHAS HABILIDADES -->
+    <section id="content">
+
+       <article class="post">
+            <h2>Habilidades</h2>
+            <ul class="lista">
+                <br>
+                <li>Desenvolvimento de sistemas e aplicações web.</li>
+                <br>
+                <li>Conhecimento em bancos de dados e modelagem de informações.</li>
+                <br>
+                <li>Experiência em programação e boas práticas de código.</li>
+                <br>
+                <li>Capacidade de transformar ideias em projetos estruturados e funcionais.</li>
+                <br>
+                <li>Criatividade para aplicar conceitos de gamificação e inovação tecnológica.</li>
+                <br>
+            </ul>
+       </article>
+
+    </section>
+    <!-- FIM DO TERCEIRO POST -->
+
+    <!-- RODAPÉ DA PÁGINA -->
+    <div id="footer">
+        <h3>Todos os direitos reservador - Junior Rodrigues</h3>
+        <h4>"Transformando ideias em soluções criativas, unindo paixão por tecnologia e inovação para construir o futuro, um projeto de cada vez."</h4>
+    </div>
+
+</body>
+</html>
